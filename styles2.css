@@ -1,0 +1,18 @@
+/* Цвета текста */
+.red { color: red; }
+.green { color: green; }
+.blue { color: blue; }
+.orange { color: orange; }
+
+/* Стили текста */
+.italic { font-style: italic; }
+.bold { font-weight: bold; }
+
+/* Размеры текста - от меньшего к большему */
+.xxsmall { font-size: xx-small; }
+.xsmall { font-size: x-small; }
+.small { font-size: small; }
+.medium { font-size: medium; }
+.large { font-size: large; }
+.xlarge { font-size: x-large; }
+.xxlarge { font-size: xx-large; }
